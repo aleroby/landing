@@ -1,0 +1,21 @@
+.banner{
+  height: 730px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.container{
+  position: absolute;
+  left: 15%;
+  top: 34%;
+}
+.container h1{
+  color: white;
+  font-size: 40px;
+}
+.container p{
+  color: lightgrey;
+  font-size: 26px;
+  margin-bottom: 44px;
+}
